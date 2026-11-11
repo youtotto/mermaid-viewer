@@ -12,11 +12,11 @@ kintone レコード内に記述した Mermaidコードを高解像度でレン�
 
 | ファイル | 用途 |
 |---|---|
-| `mermaid-viewer-1.0.1-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `mermaid-viewer-1.0.1-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
-| `mermaid-viewer-1.0.1-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
+| `mermaid-viewer-1.0.2-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `mermaid-viewer-1.0.2-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
+| `mermaid-viewer-1.0.2-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
 | `SHA256SUMS.txt` | 上記 ZIP の SHA-256 |
 
-kintone への読み込みは、kintone システム管理 →「プラグイン」→「読み込む」で `mermaid-viewer-1.0.1-free-plugin.zip` を ZIP のまま選びます。
+kintone への読み込みは、kintone システム管理 →「プラグイン」→「読み込む」で `mermaid-viewer-1.0.2-free-plugin.zip` を ZIP のまま選びます。
 
 Notion や Miro では扱いづらい 大規模なシーケンス図・ER図を、
 kintone 上で快適に閲覧できます。
