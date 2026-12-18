@@ -1,6 +1,10 @@
 kintone レコード内に記述した Mermaidコードを高解像度でレンダリングし、
 拡大・縮小・ドラッグ・全画面表示が可能なビューアプラグインです。
 
+## [v1.0.4 のダウンロード](https://github.com/youtotto/mermaid-viewer/releases/tag/v1.0.4)
+
+初回設定ガイドを追加しました。図の元になる文字列、表示するスペース、高さを順に指定できます。周りの設定を見ながら、枠で示された項目を操作できます。途中で閉じた場合も、設定画面の「設定ガイドを表示」から手順1に戻れます。
+
 ## 公式リンク
 
 - [無料版の配布ページ](https://github.com/youtotto/mermaid-viewer)
@@ -12,11 +16,11 @@ kintone レコード内に記述した Mermaidコードを高解像度でレン�
 
 | ファイル | 用途 |
 |---|---|
-| `mermaid-viewer-1.0.2-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `mermaid-viewer-1.0.2-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
-| `mermaid-viewer-1.0.2-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
+| `mermaid-viewer-1.0.4-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `mermaid-viewer-1.0.4-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
+| `mermaid-viewer-1.0.4-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
 | `SHA256SUMS.txt` | 上記 ZIP の SHA-256 |
 
-kintone への読み込みは、kintone システム管理 →「プラグイン」→「読み込む」で `mermaid-viewer-1.0.2-free-plugin.zip` を ZIP のまま選びます。
+kintone への読み込みは、kintone システム管理 →「プラグイン」→「読み込む」で `mermaid-viewer-1.0.4-free-plugin.zip` を ZIP のまま選びます。
 
 Notion や Miro では扱いづらい 大規模なシーケンス図・ER図を、
 kintone 上で快適に閲覧できます。
